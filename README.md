@@ -79,17 +79,24 @@ A collaborative web development project focused on creating a website for a univ
 - Participated in implementing website features and functionality.
 - Worked with team members using Git and GitHub.
 
-### 2. Guidebook Website
 
-A collaborative web development project published using GitHub Pages, designed to organise and present guidebook information in an accessible format.
+### 2. Guidebook Website – Project Management Guidebook
 
-**Technologies:** HTML, CSS, JavaScript and GitHub Pages.
+A collaborative web development project completed as part of my Software Engineering studies at Turku University of Applied Sciences. The website provides structured learning materials covering project management methodologies, tools and practices. Published using GitHub Pages.
 
-**My Contribution:**
-- Participated in website development and page structure.
-- Contributed to styling, layout and responsive design.
-- Collaborated in organising and presenting website content.
-- Used Git and GitHub for version control and collaboration.
+**Technologies:** HTML5, CSS3, JavaScript, Git and GitHub Pages.
+
+**My Contributions:**
+- Developed and updated multiple HTML pages across 10 different guidebook chapters.
+- Created and maintained CSS stylesheets for individual chapters.
+- Added and updated images, diagrams and visual elements.
+- Improved page layouts, colours and visual presentation.
+- Added and updated project references.
+- Managed code changes and contributed through multiple Git commits.
+- Collaborated with three other team members throughout the project.
+
+**Project Type:** Four-member university group project.
+
 
 ### 3. Smart Grocery Shopping List
 
