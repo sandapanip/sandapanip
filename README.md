@@ -65,7 +65,7 @@ The prototype will be further developed at theFIRMA and used by future Software 
 
 ## 💻 Development Projects
 
-These projects were completed as part of my Software Engineering studies at Turku University of Applied Sciences. All projects were developed collaboratively by teams of four members, with equal overall contribution and shared responsibility for planning, development, testing and project completion.
+These projects were completed as part of my Software Engineering studies at Turku University of Applied Sciences. They involved collaborative development, with individual responsibilities across planning, design, implementation, and project completion.
 
 ### 1. University Club Website
 
@@ -82,20 +82,24 @@ A collaborative web development project focused on creating a website for a univ
 
 ### 2. Guidebook Website – Project Management Guidebook
 
-A collaborative web development project completed as part of my Software Engineering studies at Turku University of Applied Sciences. The website provides structured learning materials covering project management methodologies, tools and practices. Published using GitHub Pages.
+A collaborative web development project completed as the final project for the Project Management course at Turku University of Applied Sciences. The website provides structured learning materials covering project management methodologies, tools, and practices.
 
 **Technologies:** HTML5, CSS3, JavaScript, Git and GitHub Pages.
 
-**My Contributions:**
-- Developed and updated multiple HTML pages across 10 different guidebook chapters.
-- Created and maintained CSS stylesheets for individual chapters.
-- Added and updated images, diagrams and visual elements.
-- Improved page layouts, colours and visual presentation.
-- Added and updated project references.
-- Managed code changes and contributed through multiple Git commits.
-- Collaborated with three other team members throughout the project.
+My Contributions:
 
-**Project Type:** Four-member university group project.
+- Developed and updated 10 chapter pages: 2.1, 2.3, 2.4, 3.3, 5.2, 6.1, 7.2, 7.4, 9.1, and 9.2.
+- Created and updated HTML content and page structures.
+- Worked on CSS styling and layout improvements.
+- Added and updated images and diagrams.
+- Improved page colours and visual presentation.
+- Added references and updated chapter content.
+- Managed code changes and contributed through Git commits.
+- Project Type: University group project.
+
+**Live Demo:** [View Website](https://sandapanip.github.io/project-management-guidebook/)
+
+**Repository:** [View Source Code](https://github.com/sandapanip/project-management-guidebook)
 
 
 ### 3. Smart Grocery Shopping List
