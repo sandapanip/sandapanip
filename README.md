@@ -134,7 +134,7 @@ The application supports browsing and managing second-hand comic books, customer
 
 **Project Type:** University group project (4 members).
 
-**Repository:** Private portfolio repository.
+**Repository:** [View Source Code](https://github.com/sandapanip/second-hand-comic-books-store) (Private)
 
 ## 🤝 Connect With Me
 
