@@ -109,16 +109,17 @@ A mobile application developed to help users organise grocery shopping lists, ma
 **Technologies:** React Native, Expo and TypeScript.
 
 **My Contribution:**
-- Developed the shopping list functionality.
-- Worked on application navigation and UI foundation.
-- Created reusable components for shopping lists.
-- Contributed to integrating the application structure and functionality.
-- Collaborated with team members on testing and development.
+- Developed the shopping list functionality, including creating and managing shopping lists.
+- Implemented screens for displaying shopping lists and individual list details.
+- Worked on application navigation using Expo Router.
+- Created reusable UI components, including ShoppingListCard, ListHeader and EmptyState.
+- Collaborated with team members to integrate and test the application features.
+
+**Repository:** [View Source Code](https://github.com/sandapanip/smart-grocery-shopping-list)
 
 ### 4. Second-hand Comic Book Store
 
 A collaborative web application developed as a four-member group project for the Frontend Development course at Turku University of Applied Sciences (TUAS).
-
 The application supports browsing and managing second-hand comic books, customer information, and customer orders.
 
 **Technologies:** React, TypeScript, Vite, Tailwind CSS, Supabase.
@@ -132,9 +133,7 @@ The application supports browsing and managing second-hand comic books, customer
 - Created order-related TypeScript interfaces, mock data, hooks, and services.
 - Collaborated with team members using Git and GitLab.
 
-**Project Type:** University group project (4 members).
-
-**Repository:** [View Source Code](https://github.com/sandapanip/second-hand-comic-books-store) (Private)
+**Repository:** [View Source Code](https://github.com/sandapanip/second-hand-comic-books-store)
 
 ## 🤝 Connect With Me
 
