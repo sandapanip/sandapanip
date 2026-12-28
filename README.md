@@ -117,16 +117,24 @@ A mobile application developed to help users organise grocery shopping lists, ma
 
 ### 4. Second-hand Comic Book Store
 
-A web application developed to support the management of a second-hand comic book store, including comic catalogues, customer information and order management.
+A collaborative web application developed as a four-member group project for the Frontend Development course at Turku University of Applied Sciences (TUAS).
 
-**Technologies:** React, TypeScript, Vite and Tailwind CSS.
+The application supports browsing and managing second-hand comic books, customer information, and customer orders.
 
-**My Contribution:**
-- Developed the order management functionality.
-- Worked on order creation and comic selection.
-- Implemented order calculations and status management.
-- Contributed to integrating the frontend with the application backend.
-- Collaborated with team members on testing and development.
+**Technologies:** React, TypeScript, Vite, Tailwind CSS, Supabase.
+
+**My Contributions – Order Management:**
+- Developed the order creation functionality.
+- Implemented comic book selection when creating customer orders.
+- Worked on order calculations and total price handling.
+- Developed order listing and order details functionality.
+- Implemented order status management.
+- Created order-related TypeScript interfaces, mock data, hooks, and services.
+- Collaborated with team members using Git and GitLab.
+
+**Project Type:** University group project (4 members).
+
+**Repository:** Private portfolio repository.
 
 ## 🤝 Connect With Me
 
